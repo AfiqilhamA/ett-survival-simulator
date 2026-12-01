@@ -1,0 +1,51 @@
+data_path: "dummy_dental_ett_survival_1200.csv"
+patient_id_col: "patient_id"
+sample_id_col: "restoration_id"
+
+# Ganti ke "final" saat menjalankan data asli untuk disertasi S3
+run_mode: "dev"
+
+num_cols:
+  - "patient_age"
+
+cat_cols:
+  - "sex"
+  - "country"
+  - "tooth_type"
+  - "tooth_location"
+  - "ferrule"
+  - "restoration"
+  - "post"
+  - "dentist_experience"
+
+fairness_cols:
+  - "sex"
+  - "country"
+
+targets:
+  survival:
+    time_col: "time_survival"
+    event_col: "status_survival"
+  success:
+    time_col: "time_success"
+    event_col: "status_success"
+
+profiles:
+  dev:
+    test_size: 0.30
+    cv_folds: 5
+    hyperopt_evals: 10
+    bootstrap_n: 200
+    ci_ensemble_n: 25
+    shap_bg_samples: 50
+    shap_eval_samples: 60
+    random_state: 42
+  final:
+    test_size: 0.30
+    cv_folds: 10
+    hyperopt_evals: 50
+    bootstrap_n: 1000
+    ci_ensemble_n: 40
+    shap_bg_samples: 80
+    shap_eval_samples: 100
+    random_state: 42

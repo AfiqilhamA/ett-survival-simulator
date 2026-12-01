@@ -1,0 +1,47 @@
+{
+  "num_cols": {
+    "patient_age": {
+      "min": 19.0,
+      "max": 80.0,
+      "median": 48.0
+    }
+  },
+  "cat_cols": {
+    "sex": [
+      "Female",
+      "Male"
+    ],
+    "country": [
+      "Brazil",
+      "Netherlands"
+    ],
+    "tooth_type": [
+      "Anterior",
+      "Molar",
+      "Premolar"
+    ],
+    "tooth_location": [
+      "Mandibular",
+      "Maxillary"
+    ],
+    "ferrule": [
+      "No",
+      "Yes"
+    ],
+    "restoration": [
+      "Composite_Resin",
+      "Crown"
+    ],
+    "post": [
+      "Cast_Metal",
+      "Glass_Fibre",
+      "Post_Free",
+      "Prefab_Metal"
+    ],
+    "dentist_experience": [
+      "Experienced",
+      "Moderate",
+      "Student"
+    ]
+  }
+}

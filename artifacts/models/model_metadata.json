@@ -1,0 +1,21 @@
+{
+  "run_mode": "dev",
+  "targets": {
+    "survival": {
+      "best_overall_cv": "CoxPH (Baseline)",
+      "best_prob_cv": "CoxPH (Baseline)",
+      "cv_c_index": 0.8634,
+      "test_auc": 0.902,
+      "test_c_index": 0.8704,
+      "ci_ensemble_size": 25
+    },
+    "success": {
+      "best_overall_cv": "Gradient Boosting Survival",
+      "best_prob_cv": "Gradient Boosting Survival",
+      "cv_c_index": 0.7566,
+      "test_auc": 0.8225,
+      "test_c_index": 0.7612,
+      "ci_ensemble_size": 25
+    }
+  }
+}
